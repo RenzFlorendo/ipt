@@ -1,0 +1,25 @@
+﻿@model List<InventorySystem.Models.Product>
+
+<h2>Inventory Information System</h2>
+
+<table border="1">
+    <tr>
+        <th>Product Code</th>
+        <th>Product Name</th>
+        <th>Quantity</th>
+        <th>Price</th>
+        <th>Stock Status</th>
+    </tr>
+
+    @foreach (var p in Model)
+    {
+        <tr>
+            <td>@p.ProductCode</td>
+            <td>@p.ProductName</td>
+            <td>@p.Quantity</td>
+            <td>@p.Price</td>
+            <td>@p.StockStatus</td>
+        </tr>
+    }
+
+</table>
